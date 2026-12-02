@@ -1,0 +1,4 @@
+id,fdc_id,nutrient_id,amount,data_points,derivation_id
+20001,920001,1079,10.5,,
+20002,920001,1090,160,,
+20003,920002,1079,0,,

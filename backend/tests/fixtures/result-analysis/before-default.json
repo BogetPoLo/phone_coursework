@@ -1,0 +1,8 @@
+{
+  "status": "technical_error",
+  "error": {
+    "code": "internal_error",
+    "message": "Не удалось завершить анализ продукта.",
+    "retryable": false
+  }
+}

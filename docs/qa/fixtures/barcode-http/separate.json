@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "catalog_status": "unavailable",
+  "product": null,
+  "composition": {
+    "source": "uploaded_photo_ocr",
+    "text": "Состав: овсяные хлопья, сахар.\nВозможны следы арахиса.",
+    "ingredients": [
+      {
+        "name": "овсяные хлопья",
+        "children": []
+      },
+      {
+        "name": "сахар",
+        "children": []
+      }
+    ]
+  },
+  "allergen_warnings": [],
+  "additives": [],
+  "ingredient_profiles": [
+    {
+      "ingredient": "овсяные хлопья",
+      "profile": null
+    },
+    {
+      "ingredient": "сахар",
+      "profile": null
+    }
+  ],
+  "beneficial_components": [],
+  "points_of_attention": [],
+  "vitamins_and_minerals": [],
+  "summary": {
+    "source": "template",
+    "text": "Подтверждённых характеристик для пояснения недостаточно."
+  },
+  "message": null,
+  "next_action": null
+}

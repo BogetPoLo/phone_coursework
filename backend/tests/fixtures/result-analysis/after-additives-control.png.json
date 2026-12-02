@@ -1,0 +1,178 @@
+{
+  "status": "ok",
+  "catalog_status": "not_checked",
+  "product": null,
+  "composition": {
+    "source": "uploaded_photo_ocr",
+    "text": "Состав: мука, стабилизаторы (Е501і, Е412, Е452і), Е536, усилитель вкуса Е621, куркумины (Е100), Е9999.",
+    "ingredients": [
+      {
+        "name": "мука",
+        "children": []
+      },
+      {
+        "name": "стабилизаторы",
+        "children": [
+          {
+            "name": "Е501і",
+            "children": []
+          },
+          {
+            "name": "Е412",
+            "children": []
+          },
+          {
+            "name": "Е452і",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Е536",
+        "children": []
+      },
+      {
+        "name": "усилитель вкуса",
+        "children": []
+      },
+      {
+        "name": "куркумины",
+        "children": []
+      },
+      {
+        "name": "Е9999",
+        "children": []
+      }
+    ]
+  },
+  "allergen_warnings": [],
+  "additives": [
+    {
+      "status": "known",
+      "code": "E501(i)",
+      "name": "Карбонат калия",
+      "function": "Стабилизатор",
+      "evidence": "Е501і",
+      "name_ru": "Карбонат калия",
+      "description": "«Карбонат калия» — пищевая добавка. Назначение по справочнику: Стабилизатор.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e501i",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E412",
+      "name": "Гуаровая камедь",
+      "function": "Эмульгатор, Стабилизатор, Загуститель",
+      "evidence": "Е412",
+      "name_ru": "Гуаровая камедь",
+      "description": "«Гуаровая камедь» — пищевая добавка. Назначение по справочнику: Эмульгатор, Стабилизатор, Загуститель.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e412",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E452(i)",
+      "name": "Sodium polyphosphate",
+      "function": "Эмульгатор, влагоудерживающий агент, Sequestrant, Стабилизатор, Загуститель",
+      "evidence": "Е452і",
+      "name_ru": null,
+      "description": "«Sodium polyphosphate» — пищевая добавка. Назначение по справочнику: Эмульгатор, влагоудерживающий агент, Sequestrant, Стабилизатор, Загуститель.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e452i",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E536",
+      "name": "ферроцианид калия",
+      "function": null,
+      "evidence": "Е536",
+      "name_ru": "ферроцианид калия",
+      "description": "«ферроцианид калия» — пищевая добавка.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e536",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E621",
+      "name": "Глутамат натрия",
+      "function": "усилитель вкуса и аромата",
+      "evidence": "усилитель вкуса Е621",
+      "name_ru": "Глутамат натрия",
+      "description": "«Глутамат натрия» — пищевая добавка. Назначение по справочнику: усилитель вкуса и аромата.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e621",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E100",
+      "name": "куркумины",
+      "function": "Краситель",
+      "evidence": "куркумины (Е100)",
+      "name_ru": "куркумины",
+      "description": "«куркумины» — пищевая добавка. Назначение по справочнику: Краситель.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e100",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "unknown_code",
+      "code": "E9999",
+      "name": null,
+      "function": null,
+      "evidence": "Е9999",
+      "name_ru": null,
+      "description": "Нет расшифровки в справочнике",
+      "source": null
+    }
+  ],
+  "ingredient_profiles": [
+    {
+      "ingredient": "мука",
+      "profile": null
+    },
+    {
+      "ingredient": "стабилизаторы",
+      "profile": null
+    },
+    {
+      "ingredient": "усилитель вкуса",
+      "profile": null
+    },
+    {
+      "ingredient": "куркумины",
+      "profile": null
+    }
+  ],
+  "beneficial_components": [],
+  "points_of_attention": [],
+  "vitamins_and_minerals": [],
+  "summary": {
+    "source": "template",
+    "text": "Подтверждённых характеристик для пояснения недостаточно."
+  },
+  "message": null,
+  "next_action": null
+}

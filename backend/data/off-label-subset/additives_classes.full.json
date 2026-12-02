@@ -1,0 +1,43 @@
+{
+  "en:colour": {
+    "name": {
+      "en": "Colour",
+      "ru": "Краситель"
+    }
+  },
+  "en:emulsifier": {
+    "name": {
+      "en": "Emulsifier",
+      "ru": "Эмульгатор"
+    }
+  },
+  "en:flavour-enhancer": {
+    "name": {
+      "en": "Flavour enhancer",
+      "ru": "усилитель вкуса и аромата"
+    }
+  },
+  "en:humectant": {
+    "name": {
+      "en": "Humectant",
+      "ru": "влагоудерживающий агент"
+    }
+  },
+  "en:sequestrant": {
+    "name": {
+      "en": "Sequestrant"
+    }
+  },
+  "en:stabiliser": {
+    "name": {
+      "en": "Stabiliser",
+      "ru": "Стабилизатор"
+    }
+  },
+  "en:thickener": {
+    "name": {
+      "en": "Thickener",
+      "ru": "Загуститель"
+    }
+  }
+}

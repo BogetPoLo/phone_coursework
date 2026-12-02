@@ -1,0 +1,21 @@
+{
+  "scope": "fixture",
+  "open_food_facts": {
+    "sha": "0000000000000000000000000000000000000001",
+    "path": "off",
+    "origin": "fixture:synthetic Open Food Facts full taxonomy exports"
+  },
+  "usda": {
+    "foundation_foods": {
+      "version": "fixture-foundation-01",
+      "path": "foundation",
+      "origin": "fixture:synthetic USDA Foundation Foods"
+    },
+    "sr_legacy": {
+      "version": "fixture-sr-legacy-01",
+      "path": "sr_legacy",
+      "origin": "fixture:synthetic USDA SR Legacy"
+    }
+  },
+  "verified_links": "verified_links.csv"
+}

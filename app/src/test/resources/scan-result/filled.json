@@ -1,0 +1,181 @@
+{
+  "status": "ok",
+  "catalog_status": "not_checked",
+  "product": null,
+  "composition": {
+    "source": "uploaded_photo_ocr",
+    "text": "Состав: яйца, яйца.",
+    "ingredients": [
+      {
+        "name": "яйца",
+        "children": []
+      },
+      {
+        "name": "яйца",
+        "children": []
+      }
+    ]
+  },
+  "allergen_warnings": [],
+  "additives": [],
+  "ingredient_profiles": [
+    {
+      "ingredient": "яйца",
+      "profile": {
+        "fdc_id": 910001,
+        "dataset": "foundation_foods",
+        "dataset_version": "fixture-foundation-01",
+        "basis": "per_100g_ingredient",
+        "nutrients": [
+          {
+            "name": "Protein",
+            "amount": 12.0,
+            "unit": "G"
+          },
+          {
+            "name": "Fiber, total dietary",
+            "amount": 9.5,
+            "unit": "G"
+          },
+          {
+            "name": "Magnesium, Mg",
+            "amount": 145.0,
+            "unit": "MG"
+          },
+          {
+            "name": "Thiamin",
+            "amount": 0.0,
+            "unit": "MG"
+          },
+          {
+            "name": "Fatty acids, total saturated",
+            "amount": 3.0,
+            "unit": "G"
+          }
+        ]
+      }
+    }
+  ],
+  "beneficial_components": [
+    {
+      "name": "белок",
+      "ingredient": "яйца",
+      "amount": 12.0,
+      "unit": "G",
+      "basis": "per_100g_ingredient",
+      "basis_label": "на 100 г ингредиента",
+      "source": {
+        "kind": "usda",
+        "dataset": "foundation_foods",
+        "dataset_version": "fixture-foundation-01",
+        "fdc_id": 910001,
+        "origin": "fixture:synthetic USDA Foundation Foods"
+      },
+      "explanation": "яйца — белок, клетчатка, магний",
+      "properties": [
+        {
+          "name": "белок",
+          "ingredient": "яйца",
+          "amount": 12.0,
+          "unit": "G",
+          "basis": "per_100g_ingredient",
+          "basis_label": "на 100 г ингредиента",
+          "source": {
+            "kind": "usda",
+            "dataset": "foundation_foods",
+            "dataset_version": "fixture-foundation-01",
+            "fdc_id": 910001,
+            "origin": "fixture:synthetic USDA Foundation Foods"
+          }
+        },
+        {
+          "name": "клетчатка",
+          "ingredient": "яйца",
+          "amount": 9.5,
+          "unit": "G",
+          "basis": "per_100g_ingredient",
+          "basis_label": "на 100 г ингредиента",
+          "source": {
+            "kind": "usda",
+            "dataset": "foundation_foods",
+            "dataset_version": "fixture-foundation-01",
+            "fdc_id": 910001,
+            "origin": "fixture:synthetic USDA Foundation Foods"
+          }
+        },
+        {
+          "name": "магний",
+          "ingredient": "яйца",
+          "amount": 145.0,
+          "unit": "MG",
+          "basis": "per_100g_ingredient",
+          "basis_label": "на 100 г ингредиента",
+          "source": {
+            "kind": "usda",
+            "dataset": "foundation_foods",
+            "dataset_version": "fixture-foundation-01",
+            "fdc_id": 910001,
+            "origin": "fixture:synthetic USDA Foundation Foods"
+          }
+        }
+      ]
+    }
+  ],
+  "points_of_attention": [
+    {
+      "ingredient": "яйца",
+      "properties": [
+        {
+          "name": "насыщенные жиры",
+          "ingredient": "яйца",
+          "amount": 3.0,
+          "unit": "G",
+          "basis": "per_100g_ingredient",
+          "basis_label": "на 100 г ингредиента",
+          "source": {
+            "kind": "usda",
+            "dataset": "foundation_foods",
+            "dataset_version": "fixture-foundation-01",
+            "fdc_id": 910001,
+            "origin": "fixture:synthetic USDA Foundation Foods"
+          }
+        }
+      ],
+      "name": "яйца",
+      "explanation": "яйца — насыщенные жиры — 3 G на 100 г ингредиента.",
+      "source": {
+        "kind": "usda",
+        "entry_id": "foundation_foods/910001",
+        "version": "fixture-foundation-01",
+        "origin": "fixture:synthetic USDA Foundation Foods"
+      }
+    }
+  ],
+  "vitamins_and_minerals": [
+    {
+      "name": "магний",
+      "ingredient": "яйца",
+      "amount": 145.0,
+      "unit": "MG",
+      "basis": "per_100g_ingredient",
+      "basis_label": "на 100 г ингредиента",
+      "source": {
+        "kind": "usda",
+        "dataset": "foundation_foods",
+        "dataset_version": "fixture-foundation-01",
+        "fdc_id": 910001,
+        "origin": "fixture:synthetic USDA Foundation Foods"
+      }
+    }
+  ],
+  "summary": {
+    "source": "template",
+    "text": "По данным USDA, ингредиент «яйца» содержит белок, клетчатку и магний."
+  },
+  "message": null,
+  "next_action": null,
+  "properties": {
+    "source": "template",
+    "text": "По справочным данным USDA подтверждены белок (ингредиенты: яйца); клетчатка (ингредиенты: яйца); магний (ингредиенты: яйца). Обратите внимание: ингредиент «яйца» — насыщенные жиры 3 G на 100 г ингредиента (USDA)."
+  }
+}

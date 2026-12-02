@@ -1,0 +1,313 @@
+{
+  "status": "ok",
+  "composition": {
+    "source": "uploaded_photo_ocr",
+    "text": "Состав Лапша:пшеничная мука в/с, масло растительное, соль (соль пищевая экстра,агент антислеживающий Е536), клейковина стабилизатор«премикс» (стабилизаторы: Е501і, Е412, Е452і), продукт «Соевый» (порошоксоевого соуса,сахар, соль, экстракт дрожжей, лук жареный), лук сушеный. Бульон-приправа: бульонная основа (порошок кимчи, порошок бульона кимчи, сухой концентрат специй, соус соевый, перец красный жареный, чеснок, соевая паста молочная сыворотка, мальтодекстрин, перец красный острый, перец черный,экстракт паприки, ароматизатор),соль (соль пищевая экстра, агентантислеживающий Е5з6) усилитель вкуса и аромата (E621), caxap.\nПриправа из сушеных овощей с камабоко; капуста пекинская, вкусовая добавка (соевая мука, соевый соус, сахар, соль, глюкозный сироп), лук, камабоко (фарш из рыбы, крахмалы картофельный пшеничный, глюкозный сироп), водоросли сушеные (хлопья). Продукт содержит глютен, продукты переработки молока,сои,рыбы и следы продуктов переработки ракообразных,моллюсков.",
+    "ingredients": [
+      {
+        "name": "Состав Лапша:пшеничная мука в/с",
+        "children": []
+      },
+      {
+        "name": "масло растительное",
+        "children": []
+      },
+      {
+        "name": "соль",
+        "children": [
+          {
+            "name": "соль пищевая экстра",
+            "children": []
+          },
+          {
+            "name": "агент антислеживающий",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "клейковина стабилизатор«премикс»",
+        "children": [
+          {
+            "name": "стабилизаторы",
+            "children": []
+          },
+          {
+            "name": "Е412",
+            "children": []
+          },
+          {
+            "name": "Е452і",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "продукт «Соевый»",
+        "children": [
+          {
+            "name": "порошоксоевого соуса",
+            "children": []
+          },
+          {
+            "name": "сахар",
+            "children": []
+          },
+          {
+            "name": "соль",
+            "children": []
+          },
+          {
+            "name": "экстракт дрожжей",
+            "children": []
+          },
+          {
+            "name": "лук жареный",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "лук сушеный",
+        "children": []
+      },
+      {
+        "name": "Бульон-приправа: бульонная основа",
+        "children": [
+          {
+            "name": "порошок кимчи",
+            "children": []
+          },
+          {
+            "name": "порошок бульона кимчи",
+            "children": []
+          },
+          {
+            "name": "сухой концентрат специй",
+            "children": []
+          },
+          {
+            "name": "соус соевый",
+            "children": []
+          },
+          {
+            "name": "перец красный жареный",
+            "children": []
+          },
+          {
+            "name": "чеснок",
+            "children": []
+          },
+          {
+            "name": "соевая паста молочная сыворотка",
+            "children": []
+          },
+          {
+            "name": "мальтодекстрин",
+            "children": []
+          },
+          {
+            "name": "перец красный острый",
+            "children": []
+          },
+          {
+            "name": "перец черный",
+            "children": []
+          },
+          {
+            "name": "экстракт паприки",
+            "children": []
+          },
+          {
+            "name": "ароматизатор",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "соль усилитель вкуса и аромата",
+        "children": [
+          {
+            "name": "соль пищевая экстра",
+            "children": []
+          },
+          {
+            "name": "агентантислеживающий Е5з6",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "caxap",
+        "children": []
+      },
+      {
+        "name": "Приправа из сушеных овощей с камабоко",
+        "children": []
+      },
+      {
+        "name": "капуста пекинская",
+        "children": []
+      },
+      {
+        "name": "вкусовая добавка",
+        "children": [
+          {
+            "name": "соевая мука",
+            "children": []
+          },
+          {
+            "name": "соевый соус",
+            "children": []
+          },
+          {
+            "name": "сахар",
+            "children": []
+          },
+          {
+            "name": "соль",
+            "children": []
+          },
+          {
+            "name": "глюкозный сироп",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "лук",
+        "children": []
+      },
+      {
+        "name": "камабоко",
+        "children": [
+          {
+            "name": "фарш из рыбы",
+            "children": []
+          },
+          {
+            "name": "крахмалы картофельный пшеничный",
+            "children": []
+          },
+          {
+            "name": "глюкозный сироп",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "водоросли сушеные",
+        "children": [
+          {
+            "name": "хлопья",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Продукт содержит глютен",
+        "children": []
+      },
+      {
+        "name": "продукты переработки молока",
+        "children": []
+      },
+      {
+        "name": "сои",
+        "children": []
+      },
+      {
+        "name": "рыбы и следы продуктов переработки ракообразных",
+        "children": []
+      },
+      {
+        "name": "моллюсков",
+        "children": []
+      }
+    ]
+  },
+  "allergen_warnings": [],
+  "additives": [
+    {
+      "status": "known",
+      "code": "E536",
+      "name": "ферроцианид калия",
+      "function": null,
+      "evidence": "агент антислеживающий Е536",
+      "name_ru": "ферроцианид калия",
+      "description": "«ферроцианид калия» — пищевая добавка.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e536",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E501(i)",
+      "name": "Карбонат калия",
+      "function": "Стабилизатор",
+      "evidence": "стабилизаторы: Е501і",
+      "name_ru": "Карбонат калия",
+      "description": "«Карбонат калия» — пищевая добавка. Назначение по справочнику: Стабилизатор.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e501i",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E412",
+      "name": "Гуаровая камедь",
+      "function": "Эмульгатор, Стабилизатор, Загуститель",
+      "evidence": "Е412",
+      "name_ru": "Гуаровая камедь",
+      "description": "«Гуаровая камедь» — пищевая добавка. Назначение по справочнику: Эмульгатор, Стабилизатор, Загуститель.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e412",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E452(i)",
+      "name": "Sodium polyphosphate",
+      "function": "Эмульгатор, влагоудерживающий агент, Sequestrant, Стабилизатор, Загуститель",
+      "evidence": "Е452і",
+      "name_ru": null,
+      "description": "«Sodium polyphosphate» — пищевая добавка. Назначение по справочнику: Эмульгатор, влагоудерживающий агент, Sequestrant, Стабилизатор, Загуститель.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e452i",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    },
+    {
+      "status": "known",
+      "code": "E621",
+      "name": "Глутамат натрия",
+      "function": "усилитель вкуса и аромата",
+      "evidence": "соль (соль пищевая экстра, агентантислеживающий Е5з6) усилитель вкуса и аромата (E621)",
+      "name_ru": "Глутамат натрия",
+      "description": "«Глутамат натрия» — пищевая добавка. Назначение по справочнику: усилитель вкуса и аромата.",
+      "source": {
+        "kind": "open_food_facts",
+        "entry_id": "en:e621",
+        "version": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+        "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)"
+      }
+    }
+  ],
+  "beneficial_components": [],
+  "points_of_attention": [],
+  "summary": {
+    "source": "template",
+    "text": "Подтверждённых характеристик для пояснения недостаточно."
+  }
+}

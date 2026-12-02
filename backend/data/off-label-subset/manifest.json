@@ -1,0 +1,10 @@
+{
+  "scope": "production",
+  "open_food_facts": {
+    "sha": "6c1acdfe362139bf0c57e5b18d8de324cbb6de55",
+    "path": ".",
+    "origin": "https://github.com/openfoodfacts/openfoodfacts-server/blob/6c1acdfe362139bf0c57e5b18d8de324cbb6de55/taxonomies/additives.txt (manual 8-entry ru/en label subset; blob f7f2d6be438b1ff36e780dbaba7df0feb60557c7)",
+    "sha256": "f6ecbcb46dcdee8464901b345e8f964aa1db2c2ee25c4ff609b45605ecf332d1"
+  },
+  "usda": {}
+}

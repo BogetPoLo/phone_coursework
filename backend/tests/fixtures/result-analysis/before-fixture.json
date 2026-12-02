@@ -1,0 +1,715 @@
+{
+  "status": "ok",
+  "catalog_status": "not_checked",
+  "product": null,
+  "composition": {
+    "source": "uploaded_photo_ocr",
+    "text": "ПИШЕВАЯ ЦЕННОСТЬ (НА 1ООг)\nКАЛОРИЙНОСТЬ\n*УПЫ\nБЕЛКИ\nУГЛЕВОДЫ\n440kcan/1840×Dx\n19r\n8r\n60r\nСостав Лапша:пшеничная мука в/с, масло растительное, соль (соль\nпищевая экстра,агент антислеживающий Е536), клейковина\nстабилизатор«премикс» (стабилизаторы: Е501і, Е412, Е452і), продукт\n«Соевый» (порошоксоевого соуса,сахар, соль, экстракт дрожжей,\nлук жареный), лук сушеный. Бульон-приправа: бульонная основа\n(порошок кимчи, порошок бульона кимчи, сухой концентрат специй,\nсоус соевый, перец красный жареный, чеснок, соевая паста\nмолочная сыворотка, мальтодекстрин, перец красный острый, перец\nчерный,экстракт паприки, ароматизатор),соль (соль пищевая\nэкстра, агентантислеживающий Е5з6) усилитель вкуса и аромата\n(E621), caxap.\nПриправа из сушеных овощей с камабоко; капуста пекинская,\nвкусовая добавка (соевая мука, соевый соус, сахар, соль, глюкозный\nсироп), лук, камабоко (фарш из рыбы, крахмалы картофельный\nпшеничный, глюкозный сироп), водоросли сушеные (хлопья). Продукт\nсодержит глютен, продукты переработки молока,сои,рыбы\nи следы продуктов переработки ракообразных,моллюсков.\nЭффективность Кимчи: Кимчи традиционное блюдо корейской\nкухни, представляющее собой остро приготовленные квашеные овощи.\nВ состав Кимчи входят. пищевые волокна, витамины А, в, с,\nкальций железо цинк, молочнокислые бактерии.\nПроизведено в России.",
+    "ingredients": [
+      {
+        "name": "ПИШЕВАЯ ЦЕННОСТЬ",
+        "children": [
+          {
+            "name": "НА 1ООг",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "КАЛОРИЙНОСТЬ",
+        "children": []
+      },
+      {
+        "name": "*УПЫ",
+        "children": []
+      },
+      {
+        "name": "БЕЛКИ",
+        "children": []
+      },
+      {
+        "name": "УГЛЕВОДЫ",
+        "children": []
+      },
+      {
+        "name": "440kcan/1840×Dx",
+        "children": []
+      },
+      {
+        "name": "19r",
+        "children": []
+      },
+      {
+        "name": "8r",
+        "children": []
+      },
+      {
+        "name": "60r",
+        "children": []
+      },
+      {
+        "name": "Состав Лапша:пшеничная мука в/с",
+        "children": []
+      },
+      {
+        "name": "масло растительное",
+        "children": []
+      },
+      {
+        "name": "соль",
+        "children": [
+          {
+            "name": "соль",
+            "children": []
+          },
+          {
+            "name": "пищевая экстра",
+            "children": []
+          },
+          {
+            "name": "агент антислеживающий",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "клейковина",
+        "children": []
+      },
+      {
+        "name": "стабилизатор«премикс»",
+        "children": [
+          {
+            "name": "стабилизаторы: Е501і",
+            "children": []
+          },
+          {
+            "name": "Е412",
+            "children": []
+          },
+          {
+            "name": "Е452і",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "продукт",
+        "children": []
+      },
+      {
+        "name": "«Соевый»",
+        "children": [
+          {
+            "name": "порошоксоевого соуса",
+            "children": []
+          },
+          {
+            "name": "сахар",
+            "children": []
+          },
+          {
+            "name": "соль",
+            "children": []
+          },
+          {
+            "name": "экстракт дрожжей",
+            "children": []
+          },
+          {
+            "name": "лук жареный",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "лук сушеный",
+        "children": []
+      },
+      {
+        "name": "Бульон-приправа: бульонная основа",
+        "children": []
+      },
+      {
+        "name": "порошок кимчи",
+        "children": []
+      },
+      {
+        "name": "порошок бульона кимчи",
+        "children": []
+      },
+      {
+        "name": "сухой концентрат специй",
+        "children": []
+      },
+      {
+        "name": "соус соевый",
+        "children": []
+      },
+      {
+        "name": "перец красный жареный",
+        "children": []
+      },
+      {
+        "name": "чеснок",
+        "children": []
+      },
+      {
+        "name": "соевая паста",
+        "children": []
+      },
+      {
+        "name": "молочная сыворотка",
+        "children": []
+      },
+      {
+        "name": "мальтодекстрин",
+        "children": []
+      },
+      {
+        "name": "перец красный острый",
+        "children": []
+      },
+      {
+        "name": "перец",
+        "children": []
+      },
+      {
+        "name": "черный",
+        "children": []
+      },
+      {
+        "name": "экстракт паприки",
+        "children": []
+      },
+      {
+        "name": "ароматизатор",
+        "children": []
+      },
+      {
+        "name": "соль усилитель вкуса и аромата",
+        "children": [
+          {
+            "name": "соль пищевая",
+            "children": []
+          },
+          {
+            "name": "экстра",
+            "children": []
+          },
+          {
+            "name": "агентантислеживающий Е5з6",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "E621",
+        "children": []
+      },
+      {
+        "name": "caxap",
+        "children": []
+      },
+      {
+        "name": "Приправа из сушеных овощей с камабоко",
+        "children": []
+      },
+      {
+        "name": "капуста пекинская",
+        "children": []
+      },
+      {
+        "name": "вкусовая добавка",
+        "children": [
+          {
+            "name": "соевая мука",
+            "children": []
+          },
+          {
+            "name": "соевый соус",
+            "children": []
+          },
+          {
+            "name": "сахар",
+            "children": []
+          },
+          {
+            "name": "соль",
+            "children": []
+          },
+          {
+            "name": "глюкозный",
+            "children": []
+          },
+          {
+            "name": "сироп",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "лук",
+        "children": []
+      },
+      {
+        "name": "камабоко",
+        "children": [
+          {
+            "name": "фарш из рыбы",
+            "children": []
+          },
+          {
+            "name": "крахмалы картофельный",
+            "children": []
+          },
+          {
+            "name": "пшеничный",
+            "children": []
+          },
+          {
+            "name": "глюкозный сироп",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "водоросли сушеные",
+        "children": [
+          {
+            "name": "хлопья",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Продукт",
+        "children": []
+      },
+      {
+        "name": "глютен",
+        "children": []
+      },
+      {
+        "name": "продукты переработки молока",
+        "children": []
+      },
+      {
+        "name": "сои",
+        "children": []
+      },
+      {
+        "name": "рыбы",
+        "children": []
+      },
+      {
+        "name": "и следы продуктов переработки ракообразных",
+        "children": []
+      },
+      {
+        "name": "моллюсков",
+        "children": []
+      },
+      {
+        "name": "Эффективность Кимчи: Кимчи традиционное блюдо корейской",
+        "children": []
+      },
+      {
+        "name": "кухни",
+        "children": []
+      },
+      {
+        "name": "представляющее собой остро приготовленные квашеные овощи",
+        "children": []
+      },
+      {
+        "name": "В состав Кимчи входят",
+        "children": []
+      },
+      {
+        "name": "пищевые волокна",
+        "children": []
+      },
+      {
+        "name": "витамины А",
+        "children": []
+      },
+      {
+        "name": "в",
+        "children": []
+      },
+      {
+        "name": "с",
+        "children": []
+      },
+      {
+        "name": "кальций железо цинк",
+        "children": []
+      },
+      {
+        "name": "молочнокислые бактерии",
+        "children": []
+      },
+      {
+        "name": "Произведено в России",
+        "children": []
+      }
+    ]
+  },
+  "allergen_warnings": [],
+  "additives": [
+    {
+      "status": "unknown_code",
+      "code": "E536",
+      "name": null,
+      "function": null,
+      "evidence": "Е536",
+      "name_ru": null,
+      "description": "Нет расшифровки в справочнике",
+      "source": null
+    },
+    {
+      "status": "unknown_code",
+      "code": "E412",
+      "name": null,
+      "function": null,
+      "evidence": "Е412",
+      "name_ru": null,
+      "description": "Нет расшифровки в справочнике",
+      "source": null
+    },
+    {
+      "status": "unknown_code",
+      "code": "E621",
+      "name": null,
+      "function": null,
+      "evidence": "E621",
+      "name_ru": null,
+      "description": "Нет расшифровки в справочнике",
+      "source": null
+    }
+  ],
+  "ingredient_profiles": [
+    {
+      "ingredient": "ПИШЕВАЯ ЦЕННОСТЬ",
+      "profile": null
+    },
+    {
+      "ingredient": "НА 1ООг",
+      "profile": null
+    },
+    {
+      "ingredient": "КАЛОРИЙНОСТЬ",
+      "profile": null
+    },
+    {
+      "ingredient": "*УПЫ",
+      "profile": null
+    },
+    {
+      "ingredient": "БЕЛКИ",
+      "profile": null
+    },
+    {
+      "ingredient": "УГЛЕВОДЫ",
+      "profile": null
+    },
+    {
+      "ingredient": "440kcan/1840×Dx",
+      "profile": null
+    },
+    {
+      "ingredient": "19r",
+      "profile": null
+    },
+    {
+      "ingredient": "8r",
+      "profile": null
+    },
+    {
+      "ingredient": "60r",
+      "profile": null
+    },
+    {
+      "ingredient": "Состав Лапша:пшеничная мука в/с",
+      "profile": null
+    },
+    {
+      "ingredient": "масло растительное",
+      "profile": null
+    },
+    {
+      "ingredient": "соль",
+      "profile": null
+    },
+    {
+      "ingredient": "пищевая экстра",
+      "profile": null
+    },
+    {
+      "ingredient": "агент антислеживающий",
+      "profile": null
+    },
+    {
+      "ingredient": "клейковина",
+      "profile": null
+    },
+    {
+      "ingredient": "стабилизатор«премикс»",
+      "profile": null
+    },
+    {
+      "ingredient": "стабилизаторы: Е501і",
+      "profile": null
+    },
+    {
+      "ingredient": "Е452і",
+      "profile": null
+    },
+    {
+      "ingredient": "продукт",
+      "profile": null
+    },
+    {
+      "ingredient": "«Соевый»",
+      "profile": null
+    },
+    {
+      "ingredient": "порошоксоевого соуса",
+      "profile": null
+    },
+    {
+      "ingredient": "сахар",
+      "profile": null
+    },
+    {
+      "ingredient": "экстракт дрожжей",
+      "profile": null
+    },
+    {
+      "ingredient": "лук жареный",
+      "profile": null
+    },
+    {
+      "ingredient": "лук сушеный",
+      "profile": null
+    },
+    {
+      "ingredient": "Бульон-приправа: бульонная основа",
+      "profile": null
+    },
+    {
+      "ingredient": "порошок кимчи",
+      "profile": null
+    },
+    {
+      "ingredient": "порошок бульона кимчи",
+      "profile": null
+    },
+    {
+      "ingredient": "сухой концентрат специй",
+      "profile": null
+    },
+    {
+      "ingredient": "соус соевый",
+      "profile": null
+    },
+    {
+      "ingredient": "перец красный жареный",
+      "profile": null
+    },
+    {
+      "ingredient": "чеснок",
+      "profile": null
+    },
+    {
+      "ingredient": "соевая паста",
+      "profile": null
+    },
+    {
+      "ingredient": "молочная сыворотка",
+      "profile": null
+    },
+    {
+      "ingredient": "мальтодекстрин",
+      "profile": null
+    },
+    {
+      "ingredient": "перец красный острый",
+      "profile": null
+    },
+    {
+      "ingredient": "перец",
+      "profile": null
+    },
+    {
+      "ingredient": "черный",
+      "profile": null
+    },
+    {
+      "ingredient": "экстракт паприки",
+      "profile": null
+    },
+    {
+      "ingredient": "ароматизатор",
+      "profile": null
+    },
+    {
+      "ingredient": "соль усилитель вкуса и аромата",
+      "profile": null
+    },
+    {
+      "ingredient": "соль пищевая",
+      "profile": null
+    },
+    {
+      "ingredient": "экстра",
+      "profile": null
+    },
+    {
+      "ingredient": "агентантислеживающий Е5з6",
+      "profile": null
+    },
+    {
+      "ingredient": "caxap",
+      "profile": null
+    },
+    {
+      "ingredient": "Приправа из сушеных овощей с камабоко",
+      "profile": null
+    },
+    {
+      "ingredient": "капуста пекинская",
+      "profile": null
+    },
+    {
+      "ingredient": "вкусовая добавка",
+      "profile": null
+    },
+    {
+      "ingredient": "соевая мука",
+      "profile": null
+    },
+    {
+      "ingredient": "соевый соус",
+      "profile": null
+    },
+    {
+      "ingredient": "глюкозный",
+      "profile": null
+    },
+    {
+      "ingredient": "сироп",
+      "profile": null
+    },
+    {
+      "ingredient": "лук",
+      "profile": null
+    },
+    {
+      "ingredient": "камабоко",
+      "profile": null
+    },
+    {
+      "ingredient": "фарш из рыбы",
+      "profile": null
+    },
+    {
+      "ingredient": "крахмалы картофельный",
+      "profile": null
+    },
+    {
+      "ingredient": "пшеничный",
+      "profile": null
+    },
+    {
+      "ingredient": "глюкозный сироп",
+      "profile": null
+    },
+    {
+      "ingredient": "водоросли сушеные",
+      "profile": null
+    },
+    {
+      "ingredient": "хлопья",
+      "profile": null
+    },
+    {
+      "ingredient": "глютен",
+      "profile": null
+    },
+    {
+      "ingredient": "продукты переработки молока",
+      "profile": null
+    },
+    {
+      "ingredient": "сои",
+      "profile": null
+    },
+    {
+      "ingredient": "рыбы",
+      "profile": null
+    },
+    {
+      "ingredient": "и следы продуктов переработки ракообразных",
+      "profile": null
+    },
+    {
+      "ingredient": "моллюсков",
+      "profile": null
+    },
+    {
+      "ingredient": "Эффективность Кимчи: Кимчи традиционное блюдо корейской",
+      "profile": null
+    },
+    {
+      "ingredient": "кухни",
+      "profile": null
+    },
+    {
+      "ingredient": "представляющее собой остро приготовленные квашеные овощи",
+      "profile": null
+    },
+    {
+      "ingredient": "В состав Кимчи входят",
+      "profile": null
+    },
+    {
+      "ingredient": "пищевые волокна",
+      "profile": null
+    },
+    {
+      "ingredient": "витамины А",
+      "profile": null
+    },
+    {
+      "ingredient": "в",
+      "profile": null
+    },
+    {
+      "ingredient": "с",
+      "profile": null
+    },
+    {
+      "ingredient": "кальций железо цинк",
+      "profile": null
+    },
+    {
+      "ingredient": "молочнокислые бактерии",
+      "profile": null
+    },
+    {
+      "ingredient": "Произведено в России",
+      "profile": null
+    }
+  ],
+  "beneficial_components": [],
+  "points_of_attention": [],
+  "vitamins_and_minerals": [],
+  "summary": {
+    "source": "template",
+    "text": "Подтверждённых характеристик для пояснения недостаточно."
+  },
+  "message": null,
+  "next_action": null
+}

@@ -1,0 +1,8 @@
+{
+  "status": "technical_error",
+  "error": {
+    "code": "catalog_unavailable",
+    "message": "Каталог временно недоступен. Повторите отправку фото.",
+    "retryable": true
+  }
+}

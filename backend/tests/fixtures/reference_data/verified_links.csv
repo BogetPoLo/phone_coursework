@@ -1,0 +1,4 @@
+ingredient_id,dataset,fdc_id,priority,verified,verified_by,evidence,off_sha,dataset_version,expected_description
+en:oat,sr_legacy,920001,20,true,ScanBite QA,Synthetic legacy fallback,0000000000000000000000000000000000000001,fixture-sr-legacy-01,"Fixture oats, whole (legacy)"
+en:oat,foundation_foods,910001,10,true,ScanBite QA,Synthetic preferred profile,0000000000000000000000000000000000000001,fixture-foundation-01,"Fixture oats, whole"
+en:sugar,sr_legacy,920002,10,false,,,0000000000000000000000000000000000000001,fixture-sr-legacy-01,Fixture sugar

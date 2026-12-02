@@ -1,0 +1,10 @@
+{
+  "en:peanuts": {
+    "name": {"en": "peanuts", "ru": "арахис"},
+    "synonyms": {"ru": ["арахис", "земляной орех", "арахиса"], "en": ["peanuts", "peanut"]}
+  },
+  "en:milk": {
+    "name": {"en": "milk", "ru": "молоко"},
+    "synonyms": {"ru": ["молоко", "молока"]}
+  }
+}

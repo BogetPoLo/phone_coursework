@@ -1,0 +1,12 @@
+{
+  "en:e100": {
+    "name": {"en": "E100 - Curcumin", "ru": "E100 - куркумин"},
+    "synonyms": {"en": ["E100", "Curcumin"], "ru": ["E100", "куркумин"]},
+    "additives_classes": {"en": "en:colour"}
+  },
+  "en:e160a": {
+    "name": {"en": "E160a - Carotenes", "ru": "E160a - каротины"},
+    "synonyms": {"en": ["E160a", "Carotenes"], "ru": ["E160a", "каротины"]},
+    "additives_classes": {"en": "en:colour"}
+  }
+}

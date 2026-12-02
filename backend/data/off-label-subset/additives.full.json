@@ -1,0 +1,144 @@
+{
+  "en:e100": {
+    "name": {
+      "en": "E100 - Curcumin",
+      "ru": "E100 - куркумины"
+    },
+    "synonyms": {
+      "en": [
+        "E100",
+        "Curcumin"
+      ],
+      "ru": [
+        "E100",
+        "куркумины"
+      ]
+    },
+    "additives_classes": {
+      "en": "en:colour"
+    }
+  },
+  "en:e412": {
+    "name": {
+      "en": "E412 - Guar gum",
+      "ru": "E412 - Гуаровая камедь"
+    },
+    "synonyms": {
+      "en": [
+        "E412",
+        "Guar gum"
+      ],
+      "ru": [
+        "E412",
+        "Гуаровая камедь"
+      ]
+    },
+    "additives_classes": {
+      "en": "en:emulsifier, en:stabiliser, en:thickener"
+    }
+  },
+  "en:e452": {
+    "name": {
+      "en": "E452 - Polyphosphates",
+      "ru": "E452 - Полифосфаты"
+    },
+    "synonyms": {
+      "en": [
+        "E452",
+        "Polyphosphates"
+      ],
+      "ru": [
+        "E452",
+        "Полифосфаты"
+      ]
+    },
+    "additives_classes": {
+      "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+    }
+  },
+  "en:e501": {
+    "name": {
+      "en": "E501 - Potassium carbonates"
+    },
+    "synonyms": {
+      "en": [
+        "E501",
+        "Potassium carbonates"
+      ]
+    },
+    "additives_classes": {
+      "en": "en:stabiliser"
+    }
+  },
+  "en:e536": {
+    "name": {
+      "en": "E536 - Potassium ferrocyanide",
+      "ru": "E536 - ферроцианид калия"
+    },
+    "synonyms": {
+      "en": [
+        "E536",
+        "Potassium ferrocyanide"
+      ],
+      "ru": [
+        "E536",
+        "ферроцианид калия"
+      ]
+    },
+    "additives_classes": {
+      "en": ""
+    }
+  },
+  "en:e621": {
+    "name": {
+      "en": "E621 - Monosodium glutamate",
+      "ru": "E621 - Глутамат натрия"
+    },
+    "synonyms": {
+      "en": [
+        "E621",
+        "Monosodium glutamate"
+      ],
+      "ru": [
+        "E621",
+        "Глутамат натрия"
+      ]
+    },
+    "additives_classes": {
+      "en": "en:flavour-enhancer"
+    }
+  },
+  "en:e452i": {
+    "name": {
+      "en": "E452(i) - Sodium polyphosphate"
+    },
+    "synonyms": {
+      "en": [
+        "E452(i)",
+        "Sodium polyphosphate"
+      ]
+    },
+    "additives_classes": {
+      "en": "en:emulsifier, en:humectant, en:sequestrant, en:stabiliser, en:thickener"
+    }
+  },
+  "en:e501i": {
+    "name": {
+      "en": "E501(i) - Potassium carbonate",
+      "ru": "E501(i) - Карбонат калия"
+    },
+    "synonyms": {
+      "en": [
+        "E501(i)",
+        "Potassium carbonate"
+      ],
+      "ru": [
+        "E501(i)",
+        "Карбонат калия"
+      ]
+    },
+    "additives_classes": {
+      "en": "en:stabiliser"
+    }
+  }
+}
